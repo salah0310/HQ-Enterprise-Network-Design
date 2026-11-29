@@ -14,6 +14,7 @@ The design aims to improve:
 - Security through firewall policies and DMZ isolation.
 
 ## Network Topology
+![Network Topology](Network_Topology_Salahedine.png)
 
 The HQ network architecture includes:
 
